@@ -1,0 +1,416 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1B66411C560FA71F6F26D60C /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B25B558F55E4D1955315B77 /* AppState.swift */; };
+		2B5BE9BA532DFBCE7DB4A47D /* DomainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ECBCD6CFD43DF1BA1AF908F /* DomainModels.swift */; };
+		34143F05E9339969C0338DBC /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 691B9DA11D27C96353788810 /* Theme.swift */; };
+		422B290381BA061113515293 /* CollectionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6219EC37FCB6BCF98F27B2B /* CollectionsView.swift */; };
+		54D5FA58325E4A95515ABE3A /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C646255E72E8152FC7CF8415 /* ProfileView.swift */; };
+		56AEB682BCC8E1A31C615052 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C456F386FBEE47C9B672760 /* HomeView.swift */; };
+		577FC1597B52679C160FA63E /* EventsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CF92766619747FBCD99DD59 /* EventsViews.swift */; };
+		85656103EF1AA6467B288A72 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = E907823F5CF6A358585EF91B /* Localizable.strings */; };
+		8F5830F97C607439F1E593F7 /* RecommendationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 862B027B3C1D9634B8C43E42 /* RecommendationView.swift */; };
+		92F2CE70E716B956C2198CA0 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94B028518D8F308DFF53D399 /* RootView.swift */; };
+		A1BB651AEA34840762CC955D /* LocaleManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0D1CC3D54FC953D36AE4612 /* LocaleManager.swift */; };
+		A7492158874055E33C1B184C /* WalletView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A59CAF8FEA1A4E1DC5BD5FD /* WalletView.swift */; };
+		AA94AD63B38D79D757D8E59D /* LeLingLifeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD66D07760F5CF21B2A6F60B /* LeLingLifeApp.swift */; };
+		B84E2B46E29B52A245D7AAF0 /* AuthViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31AE6D2B76DC44756F6D5545 /* AuthViews.swift */; };
+		C82A53B8E1B50D5729306420 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = C89A4441ED50688D71915037 /* APIClient.swift */; };
+		E89D84D15A6EC111F661B4DA /* BookingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91D7E7FF47985084FC700D16 /* BookingViews.swift */; };
+		E9C4D5B9B6E089444AA1F3F5 /* ServiceMarketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 564C9F5D2E9780F630E10C75 /* ServiceMarketView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		31AE6D2B76DC44756F6D5545 /* AuthViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViews.swift; sourceTree = "<group>"; };
+		3C456F386FBEE47C9B672760 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		3F24647C7EE006B21CA27196 /* LeLingLife.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LeLingLife.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		564C9F5D2E9780F630E10C75 /* ServiceMarketView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceMarketView.swift; sourceTree = "<group>"; };
+		691B9DA11D27C96353788810 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		7B25B558F55E4D1955315B77 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		7CF92766619747FBCD99DD59 /* EventsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventsViews.swift; sourceTree = "<group>"; };
+		862B027B3C1D9634B8C43E42 /* RecommendationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationView.swift; sourceTree = "<group>"; };
+		8ECBCD6CFD43DF1BA1AF908F /* DomainModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainModels.swift; sourceTree = "<group>"; };
+		91D7E7FF47985084FC700D16 /* BookingViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingViews.swift; sourceTree = "<group>"; };
+		94B028518D8F308DFF53D399 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		99A7E1F9CD76306EE8C19960 /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		9A59CAF8FEA1A4E1DC5BD5FD /* WalletView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletView.swift; sourceTree = "<group>"; };
+		B0D1CC3D54FC953D36AE4612 /* LocaleManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocaleManager.swift; sourceTree = "<group>"; };
+		C646255E72E8152FC7CF8415 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		C89A4441ED50688D71915037 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		D5291C994F266516559BE9EC /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		DD66D07760F5CF21B2A6F60B /* LeLingLifeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeLingLifeApp.swift; sourceTree = "<group>"; };
+		DE039FEADEB64EE211449005 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		E6219EC37FCB6BCF98F27B2B /* CollectionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		18517CA66A8886F708726881 /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				B0D1CC3D54FC953D36AE4612 /* LocaleManager.swift */,
+				E907823F5CF6A358585EF91B /* Localizable.strings */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+		43054E3592A62A9857ABE8A3 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C89A4441ED50688D71915037 /* APIClient.swift */,
+				7B25B558F55E4D1955315B77 /* AppState.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		68A3821F2798EAE88895CE85 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				31AE6D2B76DC44756F6D5545 /* AuthViews.swift */,
+				91D7E7FF47985084FC700D16 /* BookingViews.swift */,
+				E6219EC37FCB6BCF98F27B2B /* CollectionsView.swift */,
+				7CF92766619747FBCD99DD59 /* EventsViews.swift */,
+				3C456F386FBEE47C9B672760 /* HomeView.swift */,
+				C646255E72E8152FC7CF8415 /* ProfileView.swift */,
+				862B027B3C1D9634B8C43E42 /* RecommendationView.swift */,
+				94B028518D8F308DFF53D399 /* RootView.swift */,
+				564C9F5D2E9780F630E10C75 /* ServiceMarketView.swift */,
+				691B9DA11D27C96353788810 /* Theme.swift */,
+				9A59CAF8FEA1A4E1DC5BD5FD /* WalletView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		85EF6F1257FCA05472E8D118 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8ECBCD6CFD43DF1BA1AF908F /* DomainModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B75E518B7BE2682E3E3B411E /* LeLingLife */ = {
+			isa = PBXGroup;
+			children = (
+				DD66D07760F5CF21B2A6F60B /* LeLingLifeApp.swift */,
+				18517CA66A8886F708726881 /* Localization */,
+				85EF6F1257FCA05472E8D118 /* Models */,
+				43054E3592A62A9857ABE8A3 /* Services */,
+				68A3821F2798EAE88895CE85 /* Views */,
+			);
+			path = LeLingLife;
+			sourceTree = "<group>";
+		};
+		DD343DC89D365D45C3A11D92 = {
+			isa = PBXGroup;
+			children = (
+				B75E518B7BE2682E3E3B411E /* LeLingLife */,
+				E3C7B5BA909AF2D5ED6A5F61 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E3C7B5BA909AF2D5ED6A5F61 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3F24647C7EE006B21CA27196 /* LeLingLife.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8059FF621A2973CF6FA41583 /* LeLingLife */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2C0E72A83AC987292BB0FDC7 /* Build configuration list for PBXNativeTarget "LeLingLife" */;
+			buildPhases = (
+				E3639D7B6EBF938028C26A94 /* Sources */,
+				7410F9EDEA11970248E22885 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LeLingLife;
+			packageProductDependencies = (
+			);
+			productName = LeLingLife;
+			productReference = 3F24647C7EE006B21CA27196 /* LeLingLife.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		198252D99189FBF7B3D57834 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = D262F1980FB0AC0819C2C0E9 /* Build configuration list for PBXProject "LeLingLife" */;
+			developmentRegion = "zh-Hant";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-Hans",
+				"zh-Hant",
+			);
+			mainGroup = DD343DC89D365D45C3A11D92;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E3C7B5BA909AF2D5ED6A5F61 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8059FF621A2973CF6FA41583 /* LeLingLife */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7410F9EDEA11970248E22885 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				85656103EF1AA6467B288A72 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E3639D7B6EBF938028C26A94 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C82A53B8E1B50D5729306420 /* APIClient.swift in Sources */,
+				1B66411C560FA71F6F26D60C /* AppState.swift in Sources */,
+				B84E2B46E29B52A245D7AAF0 /* AuthViews.swift in Sources */,
+				E89D84D15A6EC111F661B4DA /* BookingViews.swift in Sources */,
+				422B290381BA061113515293 /* CollectionsView.swift in Sources */,
+				2B5BE9BA532DFBCE7DB4A47D /* DomainModels.swift in Sources */,
+				577FC1597B52679C160FA63E /* EventsViews.swift in Sources */,
+				56AEB682BCC8E1A31C615052 /* HomeView.swift in Sources */,
+				AA94AD63B38D79D757D8E59D /* LeLingLifeApp.swift in Sources */,
+				A1BB651AEA34840762CC955D /* LocaleManager.swift in Sources */,
+				54D5FA58325E4A95515ABE3A /* ProfileView.swift in Sources */,
+				8F5830F97C607439F1E593F7 /* RecommendationView.swift in Sources */,
+				92F2CE70E716B956C2198CA0 /* RootView.swift in Sources */,
+				E9C4D5B9B6E089444AA1F3F5 /* ServiceMarketView.swift in Sources */,
+				34143F05E9339969C0338DBC /* Theme.swift in Sources */,
+				A7492158874055E33C1B184C /* WalletView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		E907823F5CF6A358585EF91B /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D5291C994F266516559BE9EC /* en */,
+				DE039FEADEB64EE211449005 /* zh-Hans */,
+				99A7E1F9CD76306EE8C19960 /* zh-Hant */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		528CB3009ACD5ED1AA369070 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LeLingLife/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leling.lelinglife;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		666830B091F0002D02060743 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+		BFA08182403EFA2F967FB951 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+		D7D253280E4FE2D0BFF594DE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LeLingLife/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leling.lelinglife;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2C0E72A83AC987292BB0FDC7 /* Build configuration list for PBXNativeTarget "LeLingLife" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				528CB3009ACD5ED1AA369070 /* Debug */,
+				D7D253280E4FE2D0BFF594DE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D262F1980FB0AC0819C2C0E9 /* Build configuration list for PBXProject "LeLingLife" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				666830B091F0002D02060743 /* Debug */,
+				BFA08182403EFA2F967FB951 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 198252D99189FBF7B3D57834 /* Project object */;
+}

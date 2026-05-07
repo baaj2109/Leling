@@ -1,0 +1,177 @@
+/* Tabs */
+"tab.home" = "首頁";
+"tab.market" = "服務超市";
+"tab.recommendation" = "建議清單";
+"tab.wallet" = "錢包";
+"tab.profile" = "我的";
+
+/* App */
+"app.name" = "樂齡生活";
+"app.slogan" = "一站式退休生活解決方案";
+
+/* Auth */
+"auth.login" = "登入";
+"auth.logout" = "登出";
+"auth.signup" = "註冊";
+"auth.email" = "電子郵件";
+"auth.password" = "密碼";
+"auth.name" = "姓名";
+"auth.phone" = "聯絡電話";
+"auth.familyContact" = "家屬聯絡人";
+"auth.age" = "年齡";
+"auth.login.title" = "登入您的帳戶";
+"auth.signup.title" = "建立新帳戶";
+"auth.no.account" = "還沒有帳戶？";
+"auth.have.account" = "已經有帳戶？";
+"auth.error.invalid" = "帳號或密碼錯誤";
+"auth.error.exists" = "此電子郵件已被註冊";
+"auth.demo.hint" = "示範帳號：demo@leling.local / demo1234";
+"auth.welcome.title" = "為您的退休生活\n用心安排";
+"auth.welcome.body" = "餐飲、健康、旅遊、社交一站搞定";
+
+/* Booking + Orders */
+"booking.title" = "預約服務";
+"booking.summary" = "訂單摘要";
+"booking.note" = "想告訴規劃師的事（選填）";
+"booking.note.placeholder" = "例如：希望週四下午、需要無障礙協助";
+"booking.confirm" = "確認預約";
+"booking.success.title" = "預約完成！";
+"booking.success.body" = "規劃師將於 1 個工作日內聯繫您確認細節。";
+"booking.view.orders" = "查看我的訂單";
+"orders.title" = "我的訂單";
+"orders.empty" = "您還沒有任何訂單";
+"orders.cancel" = "取消預約";
+"orders.status.pending" = "待規劃師確認";
+"orders.status.confirmed" = "已確認";
+"orders.status.completed" = "已完成";
+"orders.status.cancelled" = "已取消";
+"tab.orders" = "訂單";
+"tab.events" = "活動";
+
+/* Events */
+"events.title" = "活動";
+"events.subtitle" = "會員自發的聚會、運動、學習活動";
+"events.create" = "發起活動";
+"events.empty" = "目前還沒有活動，您可以成為第一位發起者！";
+"events.tab.all" = "所有";
+"events.tab.mine" = "我參與的";
+"events.tab.hosted" = "我發起的";
+"events.host" = "發起人";
+"events.location" = "地點";
+"events.startsAt" = "時間";
+"events.participants" = "參加人數";
+"events.maxParticipants" = "人數上限";
+"events.category" = "分類";
+"events.title.field" = "活動標題";
+"events.description" = "活動內容";
+"events.title.placeholder" = "例如：週六大安森林公園散步";
+"events.location.placeholder" = "例如：大安森林公園 4 號出口";
+"events.description.placeholder" = "聊聊這個活動的緣由、流程與注意事項";
+"events.join" = "我要參加";
+"events.joined" = "已報名";
+"events.leave" = "取消報名";
+"events.cancel.host" = "取消活動";
+"events.delete" = "刪除活動";
+"events.edit" = "編輯活動";
+"events.status.open" = "報名中";
+"events.status.full" = "已額滿";
+"events.status.cancelled" = "已取消";
+"events.status.completed" = "已結束";
+"events.cat.walking" = "散步健走";
+"events.cat.reading" = "讀書會";
+"events.cat.dining" = "聚餐";
+"events.cat.exercise" = "運動健身";
+"events.cat.learning" = "學習進修";
+"events.cat.social" = "聯誼交流";
+"events.cat.travel" = "旅遊";
+"events.cat.other" = "其他";
+"events.host.you" = "由您發起";
+"events.unlimited" = "人數不限";
+"events.confirm.cancel" = "確定要取消這場活動？";
+"events.confirm.delete" = "確定要刪除這場活動？";
+"events.confirm.leave" = "確定要取消報名？";
+
+"common.save" = "儲存";
+
+/* Home */
+"home.greeting" = "您好，%@";
+"home.subtitle" = "今天想由我們為您安排什麼？";
+"home.hero.title" = "用心安排\n您的每一週";
+"home.hero.subtitle" = "規劃師、餐廚、健康一站搞定";
+"home.section.dimensions" = "七大生活面向";
+"home.section.recommendation" = "本週規劃師建議";
+"home.section.collections" = "精選特集";
+"home.section.collections.cta" = "看更多特集";
+"home.recommendation.cta" = "查看本週建議清單";
+"home.wallet.balance" = "錢包餘額";
+"home.wallet.expires" = "年費有效至 %@";
+
+/* Collections */
+"collections.title" = "精選特集";
+"collections.detail.title" = "特集";
+"collections.included" = "本特集服務（%d）";
+"collections.empty" = "尚無特集";
+
+/* Service tags */
+"service.tags" = "服務特色";
+
+/* Dimensions, member tiers, recommendation status labels live in Firestore
+   (catalog API). UI loads them via AppState.dimensionInfos / tierInfos / statusInfos. */
+
+/* Market */
+"market.title" = "服務超市";
+"market.filter.all" = "全部";
+"market.servicecount" = "共 %d 項服務";
+"market.price" = "NT$ %@";
+
+/* Service detail */
+"service.provider" = "服務商";
+"service.about" = "服務說明";
+"service.book" = "預約此服務";
+"service.booked" = "已加入下週清單";
+
+/* Recommendation */
+"rec.title" = "本週服務建議";
+"rec.subtitle" = "由 %@ 為您準備";
+"rec.weekof" = "服務週次：%@";
+"rec.confirm" = "一鍵確認本週清單";
+"rec.confirmed.toast" = "已確認，規劃師將儘快為您安排";
+"rec.note" = "規劃師備註";
+"rec.empty" = "尚無建議清單";
+
+/* Wallet */
+"wallet.title" = "我的錢包";
+"wallet.balance" = "目前餘額";
+"wallet.topup" = "儲值";
+"wallet.topup.self" = "自行儲值";
+"wallet.topup.family" = "親情付";
+"wallet.topup.amount" = "儲值金額";
+"wallet.topup.confirm" = "確認儲值";
+"wallet.transactions" = "交易紀錄";
+"wallet.tx.topup" = "儲值";
+"wallet.tx.spend" = "扣款";
+"wallet.tx.refund" = "退款";
+
+/* Profile */
+"profile.title" = "我的";
+"profile.expires" = "年費有效至";
+"profile.phone" = "聯絡電話";
+"profile.family" = "家屬聯絡人";
+"profile.age" = "年齡";
+"profile.settings" = "設定";
+
+/* Settings */
+"settings.title" = "設定";
+"settings.language" = "語言";
+"settings.about" = "關於樂齡生活";
+"settings.version" = "版本";
+"settings.backend" = "後端位址";
+
+/* Common */
+"common.cancel" = "取消";
+"common.confirm" = "確認";
+"common.loading" = "載入中…";
+"common.retry" = "重試";
+"common.error" = "發生錯誤";
+"common.close" = "關閉";
+"common.years_old" = "%d 歲";

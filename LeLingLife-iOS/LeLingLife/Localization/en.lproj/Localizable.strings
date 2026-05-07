@@ -1,0 +1,176 @@
+/* Tabs */
+"tab.home" = "Home";
+"tab.market" = "Marketplace";
+"tab.recommendation" = "Suggestions";
+"tab.wallet" = "Wallet";
+"tab.profile" = "Profile";
+
+/* App */
+"app.name" = "LeLing Life";
+"app.slogan" = "One-stop retirement living platform";
+
+/* Auth */
+"auth.login" = "Sign in";
+"auth.logout" = "Sign out";
+"auth.signup" = "Sign up";
+"auth.email" = "Email";
+"auth.password" = "Password";
+"auth.name" = "Name";
+"auth.phone" = "Phone";
+"auth.familyContact" = "Family contact";
+"auth.age" = "Age";
+"auth.login.title" = "Sign in to your account";
+"auth.signup.title" = "Create a new account";
+"auth.no.account" = "Don't have an account?";
+"auth.have.account" = "Already have an account?";
+"auth.error.invalid" = "Invalid email or password";
+"auth.error.exists" = "This email is already registered";
+"auth.demo.hint" = "Demo: demo@leling.local / demo1234";
+"auth.welcome.title" = "Curate your\nretirement life";
+"auth.welcome.body" = "Meals, health, travel, friends — one place";
+
+/* Booking + Orders */
+"booking.title" = "Book a service";
+"booking.summary" = "Order summary";
+"booking.note" = "Anything for your planner? (optional)";
+"booking.note.placeholder" = "e.g. Thursday afternoon, wheelchair access";
+"booking.confirm" = "Confirm booking";
+"booking.success.title" = "You're booked!";
+"booking.success.body" = "Your planner will contact you within 1 business day.";
+"booking.view.orders" = "View my orders";
+"orders.title" = "My Orders";
+"orders.empty" = "You haven't placed any orders yet.";
+"orders.cancel" = "Cancel";
+"orders.status.pending" = "Awaiting planner";
+"orders.status.confirmed" = "Confirmed";
+"orders.status.completed" = "Completed";
+"orders.status.cancelled" = "Cancelled";
+"tab.orders" = "Orders";
+"tab.events" = "Events";
+
+/* Events */
+"events.title" = "Events";
+"events.subtitle" = "Member-organized gatherings, sports, and study groups";
+"events.create" = "Host an event";
+"events.empty" = "No events yet — be the first to host one!";
+"events.tab.all" = "All";
+"events.tab.mine" = "Joined";
+"events.tab.hosted" = "Hosted";
+"events.host" = "Host";
+"events.location" = "Location";
+"events.startsAt" = "When";
+"events.participants" = "Participants";
+"events.maxParticipants" = "Max participants";
+"events.category" = "Category";
+"events.title.field" = "Event title";
+"events.description" = "Description";
+"events.title.placeholder" = "e.g. Saturday morning walk";
+"events.location.placeholder" = "e.g. Da'an Park exit 4";
+"events.description.placeholder" = "Tell people what this event is about";
+"events.join" = "Join";
+"events.joined" = "Joined";
+"events.leave" = "Leave";
+"events.cancel.host" = "Cancel event";
+"events.delete" = "Delete event";
+"events.edit" = "Edit event";
+"events.status.open" = "Open";
+"events.status.full" = "Full";
+"events.status.cancelled" = "Cancelled";
+"events.status.completed" = "Ended";
+"events.cat.walking" = "Walking";
+"events.cat.reading" = "Reading";
+"events.cat.dining" = "Dining";
+"events.cat.exercise" = "Exercise";
+"events.cat.learning" = "Learning";
+"events.cat.social" = "Social";
+"events.cat.travel" = "Travel";
+"events.cat.other" = "Other";
+"events.host.you" = "Hosted by you";
+"events.unlimited" = "Unlimited";
+"events.confirm.cancel" = "Cancel this event?";
+"events.confirm.delete" = "Delete this event?";
+"events.confirm.leave" = "Leave this event?";
+
+"common.save" = "Save";
+
+/* Home */
+"home.greeting" = "Hello, %@";
+"home.subtitle" = "What can we arrange for you today?";
+"home.hero.title" = "Your week,\ncared for.";
+"home.hero.subtitle" = "Planner, meals, health — one place";
+"home.section.dimensions" = "Seven life dimensions";
+"home.section.recommendation" = "This week's planner suggestions";
+"home.section.collections" = "Curated themes";
+"home.section.collections.cta" = "More themes";
+"home.recommendation.cta" = "View this week's list";
+"home.wallet.balance" = "Wallet balance";
+"home.wallet.expires" = "Membership valid until %@";
+
+/* Collections */
+"collections.title" = "Curated Themes";
+"collections.detail.title" = "Theme";
+"collections.included" = "Services in this theme (%d)";
+"collections.empty" = "No themes yet";
+
+/* Service tags */
+"service.tags" = "Highlights";
+
+/* Dimension / tier / status labels are served from Firestore (catalog API). */
+
+/* Market */
+"market.title" = "Marketplace";
+"market.filter.all" = "All";
+"market.servicecount" = "%d services";
+"market.price" = "$ %@";
+
+/* Service detail */
+"service.provider" = "Provider";
+"service.about" = "About this service";
+"service.book" = "Book this service";
+"service.booked" = "Added to next week's list";
+
+/* Recommendation */
+"rec.title" = "This week's suggestions";
+"rec.subtitle" = "Prepared by %@";
+"rec.weekof" = "Week of %@";
+"rec.confirm" = "Confirm this week's list";
+"rec.confirmed.toast" = "Confirmed — your planner will arrange shortly";
+"rec.note" = "Planner note";
+"rec.empty" = "No suggestions yet";
+
+/* Wallet */
+"wallet.title" = "My Wallet";
+"wallet.balance" = "Current balance";
+"wallet.topup" = "Top up";
+"wallet.topup.self" = "Top up myself";
+"wallet.topup.family" = "Family pay";
+"wallet.topup.amount" = "Top-up amount";
+"wallet.topup.confirm" = "Confirm top-up";
+"wallet.transactions" = "Transactions";
+"wallet.tx.topup" = "Top-up";
+"wallet.tx.spend" = "Spend";
+"wallet.tx.refund" = "Refund";
+
+/* Profile */
+"profile.title" = "Profile";
+"profile.expires" = "Membership valid until";
+"profile.phone" = "Phone";
+"profile.family" = "Family contact";
+"profile.age" = "Age";
+"profile.settings" = "Settings";
+
+/* Settings */
+"settings.title" = "Settings";
+"settings.language" = "Language";
+"settings.about" = "About LeLing Life";
+"settings.version" = "Version";
+"settings.backend" = "Backend URL";
+
+/* Common */
+"common.cancel" = "Cancel";
+"common.confirm" = "Confirm";
+"common.loading" = "Loading…";
+"common.retry" = "Retry";
+"common.error" = "Something went wrong";
+"common.close" = "Close";
+"common.years_old" = "%d years old";
