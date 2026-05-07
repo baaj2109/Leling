@@ -1,0 +1,11 @@
+{
+  "name": "leling-screenshot-tool",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "shoot": "node screenshot.js"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0"
+  }
+}

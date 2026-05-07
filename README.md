@@ -45,6 +45,49 @@ make help        # 看全部指令
 - `:3002` — Client 會員網頁
 - `:4000` — Firestore Emulator UI（debug 用）
 
+## 畫面預覽
+
+### 會員端 Web (`leling-client`, port 3002)
+
+| 登入 | 首頁（暖橘 hero） |
+| --- | --- |
+| ![Login](docs/screenshots/client-login.png) | ![Home](docs/screenshots/client-home.png) |
+
+| 服務超市 | 活動列表 |
+| --- | --- |
+| ![Services](docs/screenshots/client-services.png) | ![Events](docs/screenshots/client-events.png) |
+
+| 發起活動 | 我的訂單 |
+| --- | --- |
+| ![New event](docs/screenshots/client-events-new.png) | ![Orders](docs/screenshots/client-orders.png) |
+
+| 錢包 | 我的 |
+| --- | --- |
+| ![Wallet](docs/screenshots/client-wallet.png) | ![Profile](docs/screenshots/client-profile.png) |
+
+#### 手機尺寸（同一份程式自動切換 bottom nav）
+
+<p align="center">
+  <img src="docs/screenshots/client-home-mobile.png" alt="Mobile home" width="280" />
+  <img src="docs/screenshots/client-events-mobile.png" alt="Mobile events" width="280" />
+</p>
+
+### 管理後台 (`leling-admin`, port 3001)
+
+| 服務管理 | 特集管理 |
+| --- | --- |
+| ![Admin services](docs/screenshots/admin-services.png) | ![Admin collections](docs/screenshots/admin-collections.png) |
+
+| 活動管理（可強制編輯／刪除） | 會員管理 |
+| --- | --- |
+| ![Admin events](docs/screenshots/admin-events.png) | ![Admin users](docs/screenshots/admin-users.png) |
+
+| 系統選單（catalog 編輯維度／等級／狀態） |
+| --- |
+| ![Admin catalog](docs/screenshots/admin-catalog.png) |
+
+> 截圖由 `tools/screenshots/screenshot.js` 自動產生，跑 `make run` 後在 `tools/screenshots/` 跑 `npm i && npm run shoot` 即可重產。
+
 ## 各端能做什麼
 
 **會員端（iOS / Web）— 兩端功能對齊**
@@ -83,7 +126,7 @@ make help        # 看全部指令
 
 ## MVP 邊界
 
-- 沒有登入 / 帳號系統（`/api/users/me` 一律回 seed 那位會員）
 - 沒有真實第三方串接（美團、京東健康等）
-- 沒有支付閘道
+- 沒有支付閘道（錢包儲值是模擬的）
 - 沒有家屬端小程序（不過子女可以直接用會員網頁的「親情付」儲值）
+- Admin 後台沒有登入閘（純本地部署，靠 network 隔離保護）
